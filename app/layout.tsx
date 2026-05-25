@@ -15,14 +15,14 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Alex Johnson — Full Stack Developer',
+  title: 'Rohith Jagan — Software Engineer',
   description:
-    'Portfolio of Alex Johnson — Full Stack & Blockchain Developer building scalable, beautiful web experiences.',
-  keywords: ['developer', 'portfolio', 'full stack', 'react', 'next.js', 'blockchain'],
+    'Portfolio of Rohith Jagan — Software Engineer building scalable, high-performance software systems and intelligent digital experiences.',
+  keywords: ['developer', 'portfolio', 'software engineer', 'react', 'next.js', 'AI', 'blockchain'],
   openGraph: {
-    title: 'Alex Johnson — Full Stack Developer',
+    title: 'Rohith Jagan — Software Engineer',
     description:
-      'Portfolio of Alex Johnson — Full Stack & Blockchain Developer building scalable, beautiful web experiences.',
+      'Portfolio of Rohith Jagan — Software Engineer building scalable, high-performance software systems and intelligent digital experiences.',
     type: 'website',
   },
 };
